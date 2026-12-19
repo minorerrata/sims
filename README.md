@@ -1,6 +1,6 @@
 # Ten Thousand Tuesdays: simulation code
 
-The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small everyday question, builds a simple model of it in code, and runs it 10,000 times. Every number shown on screen or written in a video description comes from one of the five simulations here.
+The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small everyday question, builds a simple model of it in code, and runs it 10,000 times. Every simulated number shown on screen or written in a video description comes from one of the five simulations here; outside figures are cited to their papers.
 
 *A Minor Errata production.*
 
@@ -50,7 +50,7 @@ The commands use the defaults: 10,000 runs per case and 1,000 per sensitivity se
 ## Licence
 
 - **Code:** MIT, see `LICENSE`.
-- **Text and case files** (this README, `REPRODUCE.md`, and the `results.json`, `sens.json`, `sweep.json` and `.npz` output files): CC BY 4.0, <https://creativecommons.org/licenses/by/4.0/>.
+- **Text and data files** (this README, `REPRODUCE.md`, and the `results.json`, `sens.json`, `sweep.json` and `.npz` output files): CC BY 4.0, <https://creativecommons.org/licenses/by/4.0/>.
 
 The videos themselves, with their narration, artwork and music, are separate works and are not part of this repository.
 

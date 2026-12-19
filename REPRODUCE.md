@@ -1,6 +1,6 @@
 # Reproduction record
 
-Run on 19 December 2026 (UTC) with Python 3.12 and the pinned dependencies (NumPy 2.3.5, pytest 8.4.2), on a Windows 11 desktop, one job at a time at below-normal priority on a shared CPU, from a scratch copy of this repository so the committed outputs were not overwritten.
+Run on 19 December 2026 (UTC) with Python 3.12 and the pinned dependencies (NumPy 2.3.5, pytest 8.4.2), on a shared Windows desktop, one job at a time at below-normal priority on a shared CPU, from a scratch copy of this repository so the committed outputs were not overwritten.
 
 ## Tests
 

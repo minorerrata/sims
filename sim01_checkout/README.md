@@ -2,7 +2,9 @@
 
 **Video:** "Is One Big Queue Fairer? Or Faster? We Ran It 10,000 Times." (Ten Thousand Tuesdays, a Short)
 
-**Watch:** VIDEO_LINK_PENDING
+The narration is a synthetic voice. The opening illustration, the till and the trolley sprites are AI-generated. None of these is part of this repository.
+
+**Watch:** Not yet published.
 
 The channel: https://www.youtube.com/@tenthousandtuesdays
 

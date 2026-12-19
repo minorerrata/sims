@@ -2,7 +2,9 @@
 
 **Video:** "Who Caused This Traffic Jam? We Ran It 10,000 Times." (Ten Thousand Tuesdays, a Short)
 
-**Watch:** VIDEO_LINK_PENDING
+The narration is a synthetic voice. The opening illustration is AI-generated. Neither is part of this repository.
+
+**Watch:** Not yet published.
 
 The channel: https://www.youtube.com/@tenthousandtuesdays
 
@@ -12,7 +14,7 @@ On a one-lane ring road with no crash and no roadworks, one driver brakes for tw
 
 ## The model
 
-The Nagel-Schreckenberg traffic model (Nagel and Schreckenberg, 1992) on a ring. Each second, every car in turn:
+The Nagel-Schreckenberg traffic model (Nagel and Schreckenberg, "A cellular automaton model for freeway traffic", J. Phys. I France 2 (1992) 2221–2229) on a ring. Each second, every car in turn:
 
 1. speeds up by one step if it can, up to the top speed;
 2. slows to fit the gap to the car ahead;
@@ -25,7 +27,7 @@ Parameters (from `Params` in `model.py`, as saved in `results.json` under `param
 
 | Parameter | Value | Note |
 |---|---|---|
-| Cell length | 7.5 m | Conventional scale for this model. |
+| Cell length | 7.5 m | Conventional scale for this model (scale as in Chowdhury, Santen and Schadschneider, Physics Reports 329, 2000). |
 | Step | 1 second | |
 | Top speed | 5 cells per step (135 km/h) | |
 | Chance of hesitating | 0.3 each second, for a moving car | Assumption. |
@@ -40,7 +42,7 @@ Parameters (from `Params` in `model.py`, as saved in `results.json` under `param
 | Seed | 10000 | Stated in the video. |
 | Runs | 10,000 per case | Stated in the video. |
 
-The picture run is run 4 of the 10,000: the first run (by index) with a jam at minute 10 both with and without the brake, a jam before the brake, and no jam with 18 cars. The rule is in `tokens.py`, not chosen by eye.
+The picture run is run 4 of the 10,000: the first run (by index) with a jam at minute 10 both with and without the brake, a jam before the brake, no jam with 18 cars, and the brake changes at least one car's position at some second. The rule is in `tokens.py`, not chosen by eye.
 
 ## Assumptions and limits
 
@@ -85,7 +87,7 @@ Numbers in the video description (the final cut does not show them):
 
 | Said | Value | Key in `results.json` | How derived |
 |---|---|---|---|
-| Median first jam 34 seconds in | 34 | `derived.median_onset_s` | `tap.median_onset_min` (0.567) times 60, rounded. |
+| Median first jam 34 seconds in | 34 | `derived.median_onset_s` | `tap.median_onset_min` (0.567) times 60, rounded. Jams are only detected from 30 s, so this is 4 s after detection starts. |
 | Jam moves backwards in 99.3% of jammed runs | 0.9927 | `tap.share_behind` | |
 | Mean speed 15.1 km/h over 6,187 runs | 15.09; 6187 | `tap.front_speed_mean_kmh`; `tap.front_speed_runs` | |
 | Nine in ten between 10.0 and 18.9 km/h | 9.96; 18.85 | `tap.front_speed_p05_kmh`; `tap.front_speed_p95_kmh` | 5th and 95th percentiles. |
