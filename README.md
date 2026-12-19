@@ -35,7 +35,7 @@ Run every command from the repository root. `run.py` and `tokens.py` rewrite the
 
 ## Reproducing each video
 
-The commands use the defaults: 10,000 runs per case and 1,000 per sensitivity setting. Fewer runs give different numbers from the videos; only the defaults reproduce them. The checkout simulation takes seconds, the jam, bus and 37% simulations about a minute each, plane boarding several minutes. After `run.py`, `tokens.py` adds the derived numbers and the picture run (run 1, or the run chosen by the rule the video states). With `--script PATH` it instead checks every `{{token}}` in a narration script against `results.json`.
+The commands use the defaults: 10,000 runs per case and 1,000 per sensitivity setting. Fewer runs give different numbers from the videos; only the defaults reproduce them. On a busy shared desktop, the 37% simulation took seconds, the checkout and jam simulations under 3 minutes each, bus bunching about 4 minutes and plane boarding about 11 minutes (`REPRODUCE.md` lists the times); a quiet machine is faster. After `run.py`, `tokens.py` adds the derived numbers and the picture run (run 1, or the run chosen by the rule the video states). With `--script PATH` it instead checks every `{{token}}` in a narration script against `results.json`.
 
 | Video | Commands | Where the numbers are |
 |---|---|---|
