@@ -1,0 +1,151 @@
+{
+ "runs": 1000,
+ "settings": {
+  "base": {
+   "mean_stow_s": 5.0,
+   "shuffle_s": 5
+  },
+  "stow_2.5": {
+   "mean_stow_s": 2.5,
+   "shuffle_s": 5
+  },
+  "stow_10": {
+   "mean_stow_s": 10.0,
+   "shuffle_s": 5
+  },
+  "shuffle_0": {
+   "mean_stow_s": 5.0,
+   "shuffle_s": 0
+  },
+  "shuffle_2": {
+   "mean_stow_s": 5.0,
+   "shuffle_s": 2
+  },
+  "shuffle_10": {
+   "mean_stow_s": 5.0,
+   "shuffle_s": 10
+  }
+ },
+ "results": {
+  "base": {
+   "mean_board_s": {
+    "random": 283.8,
+    "blocks": 328.1,
+    "back_to_front": 442.8,
+    "front_to_back": 552.7,
+    "wilma": 204.2,
+    "steffen": 157.9
+   },
+   "order_five": [
+    "steffen",
+    "wilma",
+    "random",
+    "blocks",
+    "back_to_front"
+   ],
+   "random_beats_blocks": 0.955,
+   "wilma_minus_random_s": -79.6,
+   "steffen_over_blocks": 0.481
+  },
+  "stow_2.5": {
+   "mean_board_s": {
+    "random": 209.0,
+    "blocks": 230.8,
+    "back_to_front": 291.8,
+    "front_to_back": 374.1,
+    "wilma": 127.1,
+    "steffen": 106.2
+   },
+   "order_five": [
+    "steffen",
+    "wilma",
+    "random",
+    "blocks",
+    "back_to_front"
+   ],
+   "random_beats_blocks": 0.879,
+   "wilma_minus_random_s": -81.9,
+   "steffen_over_blocks": 0.46
+  },
+  "stow_10": {
+   "mean_board_s": {
+    "random": 441.5,
+    "blocks": 530.1,
+    "back_to_front": 748.0,
+    "front_to_back": 912.8,
+    "wilma": 362.4,
+    "steffen": 266.9
+   },
+   "order_five": [
+    "steffen",
+    "wilma",
+    "random",
+    "blocks",
+    "back_to_front"
+   ],
+   "random_beats_blocks": 0.983,
+   "wilma_minus_random_s": -79.1,
+   "steffen_over_blocks": 0.503
+  },
+  "shuffle_0": {
+   "mean_board_s": {
+    "random": 207.6,
+    "blocks": 238.7,
+    "back_to_front": 318.3,
+    "front_to_back": 373.7,
+    "wilma": 204.2,
+    "steffen": 157.9
+   },
+   "order_five": [
+    "steffen",
+    "wilma",
+    "random",
+    "blocks",
+    "back_to_front"
+   ],
+   "random_beats_blocks": 0.949,
+   "wilma_minus_random_s": -3.3,
+   "steffen_over_blocks": 0.662
+  },
+  "shuffle_2": {
+   "mean_board_s": {
+    "random": 235.6,
+    "blocks": 272.2,
+    "back_to_front": 367.9,
+    "front_to_back": 445.0,
+    "wilma": 204.2,
+    "steffen": 157.9
+   },
+   "order_five": [
+    "steffen",
+    "wilma",
+    "random",
+    "blocks",
+    "back_to_front"
+   ],
+   "random_beats_blocks": 0.964,
+   "wilma_minus_random_s": -31.4,
+   "steffen_over_blocks": 0.58
+  },
+  "shuffle_10": {
+   "mean_board_s": {
+    "random": 371.5,
+    "blocks": 428.2,
+    "back_to_front": 567.6,
+    "front_to_back": 732.1,
+    "wilma": 204.2,
+    "steffen": 157.9
+   },
+   "order_five": [
+    "steffen",
+    "wilma",
+    "random",
+    "blocks",
+    "back_to_front"
+   ],
+   "random_beats_blocks": 0.935,
+   "wilma_minus_random_s": -167.3,
+   "steffen_over_blocks": 0.369
+  }
+ }
+}

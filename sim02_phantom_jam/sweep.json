@@ -1,0 +1,254 @@
+{
+ "runs_per_point": 1000,
+ "points": [
+  {
+   "cars": 6,
+   "density_per_cell": 0.04,
+   "density_per_km": 5.3,
+   "tap_share_jam_at_10": 0.0,
+   "tap_share_jam_before_tap": 0.0,
+   "tap_share_jam_born_after_tap": 0.0,
+   "notap_share_jam_at_10": 0.0,
+   "notap_share_jam_before_tap": 0.0,
+   "notap_share_jam_born_after_tap": 0.0
+  },
+  {
+   "cars": 8,
+   "density_per_cell": 0.0533,
+   "density_per_km": 7.1,
+   "tap_share_jam_at_10": 0.0,
+   "tap_share_jam_before_tap": 0.0,
+   "tap_share_jam_born_after_tap": 0.0,
+   "notap_share_jam_at_10": 0.0,
+   "notap_share_jam_before_tap": 0.0,
+   "notap_share_jam_born_after_tap": 0.0
+  },
+  {
+   "cars": 10,
+   "density_per_cell": 0.0667,
+   "density_per_km": 8.9,
+   "tap_share_jam_at_10": 0.0,
+   "tap_share_jam_before_tap": 0.0,
+   "tap_share_jam_born_after_tap": 0.0,
+   "notap_share_jam_at_10": 0.0,
+   "notap_share_jam_before_tap": 0.0,
+   "notap_share_jam_born_after_tap": 0.0
+  },
+  {
+   "cars": 12,
+   "density_per_cell": 0.08,
+   "density_per_km": 10.7,
+   "tap_share_jam_at_10": 0.0,
+   "tap_share_jam_before_tap": 0.0,
+   "tap_share_jam_born_after_tap": 0.008,
+   "notap_share_jam_at_10": 0.0,
+   "notap_share_jam_before_tap": 0.0,
+   "notap_share_jam_born_after_tap": 0.0
+  },
+  {
+   "cars": 14,
+   "density_per_cell": 0.0933,
+   "density_per_km": 12.4,
+   "tap_share_jam_at_10": 0.0,
+   "tap_share_jam_before_tap": 0.001,
+   "tap_share_jam_born_after_tap": 0.047,
+   "notap_share_jam_at_10": 0.0,
+   "notap_share_jam_before_tap": 0.001,
+   "notap_share_jam_born_after_tap": 0.0
+  },
+  {
+   "cars": 16,
+   "density_per_cell": 0.1067,
+   "density_per_km": 14.2,
+   "tap_share_jam_at_10": 0.0,
+   "tap_share_jam_before_tap": 0.021,
+   "tap_share_jam_born_after_tap": 0.163,
+   "notap_share_jam_at_10": 0.0,
+   "notap_share_jam_before_tap": 0.021,
+   "notap_share_jam_born_after_tap": 0.003
+  },
+  {
+   "cars": 18,
+   "density_per_cell": 0.12,
+   "density_per_km": 16.0,
+   "tap_share_jam_at_10": 0.007,
+   "tap_share_jam_before_tap": 0.11,
+   "tap_share_jam_born_after_tap": 0.383,
+   "notap_share_jam_at_10": 0.008,
+   "notap_share_jam_before_tap": 0.11,
+   "notap_share_jam_born_after_tap": 0.111
+  },
+  {
+   "cars": 20,
+   "density_per_cell": 0.1333,
+   "density_per_km": 17.8,
+   "tap_share_jam_at_10": 0.09,
+   "tap_share_jam_before_tap": 0.393,
+   "tap_share_jam_born_after_tap": 0.438,
+   "notap_share_jam_at_10": 0.088,
+   "notap_share_jam_before_tap": 0.393,
+   "notap_share_jam_born_after_tap": 0.365
+  },
+  {
+   "cars": 22,
+   "density_per_cell": 0.1467,
+   "density_per_km": 19.6,
+   "tap_share_jam_at_10": 0.199,
+   "tap_share_jam_before_tap": 0.67,
+   "tap_share_jam_born_after_tap": 0.283,
+   "notap_share_jam_at_10": 0.201,
+   "notap_share_jam_before_tap": 0.67,
+   "notap_share_jam_born_after_tap": 0.293
+  },
+  {
+   "cars": 24,
+   "density_per_cell": 0.16,
+   "density_per_km": 21.3,
+   "tap_share_jam_at_10": 0.322,
+   "tap_share_jam_before_tap": 0.811,
+   "tap_share_jam_born_after_tap": 0.184,
+   "notap_share_jam_at_10": 0.317,
+   "notap_share_jam_before_tap": 0.811,
+   "notap_share_jam_born_after_tap": 0.182
+  },
+  {
+   "cars": 26,
+   "density_per_cell": 0.1733,
+   "density_per_km": 23.1,
+   "tap_share_jam_at_10": 0.436,
+   "tap_share_jam_before_tap": 0.886,
+   "tap_share_jam_born_after_tap": 0.114,
+   "notap_share_jam_at_10": 0.444,
+   "notap_share_jam_before_tap": 0.886,
+   "notap_share_jam_born_after_tap": 0.114
+  },
+  {
+   "cars": 28,
+   "density_per_cell": 0.1867,
+   "density_per_km": 24.9,
+   "tap_share_jam_at_10": 0.564,
+   "tap_share_jam_before_tap": 0.944,
+   "tap_share_jam_born_after_tap": 0.055,
+   "notap_share_jam_at_10": 0.55,
+   "notap_share_jam_before_tap": 0.944,
+   "notap_share_jam_born_after_tap": 0.056
+  },
+  {
+   "cars": 30,
+   "density_per_cell": 0.2,
+   "density_per_km": 26.7,
+   "tap_share_jam_at_10": 0.632,
+   "tap_share_jam_before_tap": 0.979,
+   "tap_share_jam_born_after_tap": 0.021,
+   "notap_share_jam_at_10": 0.637,
+   "notap_share_jam_before_tap": 0.979,
+   "notap_share_jam_born_after_tap": 0.021
+  },
+  {
+   "cars": 32,
+   "density_per_cell": 0.2133,
+   "density_per_km": 28.4,
+   "tap_share_jam_at_10": 0.691,
+   "tap_share_jam_before_tap": 0.987,
+   "tap_share_jam_born_after_tap": 0.013,
+   "notap_share_jam_at_10": 0.694,
+   "notap_share_jam_before_tap": 0.987,
+   "notap_share_jam_born_after_tap": 0.013
+  },
+  {
+   "cars": 34,
+   "density_per_cell": 0.2267,
+   "density_per_km": 30.2,
+   "tap_share_jam_at_10": 0.742,
+   "tap_share_jam_before_tap": 0.994,
+   "tap_share_jam_born_after_tap": 0.006,
+   "notap_share_jam_at_10": 0.733,
+   "notap_share_jam_before_tap": 0.994,
+   "notap_share_jam_born_after_tap": 0.006
+  },
+  {
+   "cars": 36,
+   "density_per_cell": 0.24,
+   "density_per_km": 32.0,
+   "tap_share_jam_at_10": 0.771,
+   "tap_share_jam_before_tap": 0.996,
+   "tap_share_jam_born_after_tap": 0.004,
+   "notap_share_jam_at_10": 0.769,
+   "notap_share_jam_before_tap": 0.996,
+   "notap_share_jam_born_after_tap": 0.004
+  },
+  {
+   "cars": 38,
+   "density_per_cell": 0.2533,
+   "density_per_km": 33.8,
+   "tap_share_jam_at_10": 0.812,
+   "tap_share_jam_before_tap": 0.998,
+   "tap_share_jam_born_after_tap": 0.002,
+   "notap_share_jam_at_10": 0.813,
+   "notap_share_jam_before_tap": 0.998,
+   "notap_share_jam_born_after_tap": 0.002
+  },
+  {
+   "cars": 40,
+   "density_per_cell": 0.2667,
+   "density_per_km": 35.6,
+   "tap_share_jam_at_10": 0.839,
+   "tap_share_jam_before_tap": 0.999,
+   "tap_share_jam_born_after_tap": 0.001,
+   "notap_share_jam_at_10": 0.834,
+   "notap_share_jam_before_tap": 0.999,
+   "notap_share_jam_born_after_tap": 0.001
+  },
+  {
+   "cars": 45,
+   "density_per_cell": 0.3,
+   "density_per_km": 40.0,
+   "tap_share_jam_at_10": 0.918,
+   "tap_share_jam_before_tap": 1.0,
+   "tap_share_jam_born_after_tap": 0.0,
+   "notap_share_jam_at_10": 0.924,
+   "notap_share_jam_before_tap": 1.0,
+   "notap_share_jam_born_after_tap": 0.0
+  },
+  {
+   "cars": 50,
+   "density_per_cell": 0.3333,
+   "density_per_km": 44.4,
+   "tap_share_jam_at_10": 0.95,
+   "tap_share_jam_before_tap": 1.0,
+   "tap_share_jam_born_after_tap": 0.0,
+   "notap_share_jam_at_10": 0.946,
+   "notap_share_jam_before_tap": 1.0,
+   "notap_share_jam_born_after_tap": 0.0
+  }
+ ],
+ "sensitivity_p": [
+  {
+   "p_hesitate": 0.1,
+   "tap_share_jam_at_10": 0.199,
+   "tap_front_mean_kmh": 21.73,
+   "notap_share_jam_at_10": 0.201,
+   "notap_front_mean_kmh": 21.49,
+   "notap_share_jam_before_tap": 0.363
+  },
+  {
+   "p_hesitate": 0.2,
+   "tap_share_jam_at_10": 0.406,
+   "tap_front_mean_kmh": 18.2,
+   "notap_share_jam_at_10": 0.409,
+   "notap_front_mean_kmh": 17.96,
+   "notap_share_jam_before_tap": 0.813
+  },
+  {
+   "p_hesitate": 0.5,
+   "tap_share_jam_at_10": 0.897,
+   "tap_front_mean_kmh": 10.03,
+   "notap_share_jam_at_10": 0.894,
+   "notap_front_mean_kmh": 10.0,
+   "notap_share_jam_before_tap": 1.0
+  }
+ ],
+ "sparse_rule": "fewest cars removed from 30 such that tap share jammed at minute 10 <= 5% in the sweep (grid of car counts)",
+ "sparse_cars": 18,
+ "elapsed_s": 90.3
+}

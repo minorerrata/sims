@@ -1,0 +1,55 @@
+# Ten Thousand Tuesdays: simulation code
+
+The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small everyday question, builds a simple model of it in code, and runs it 10,000 times. Every number shown on screen or written in a video description comes from one of the five simulations here.
+
+*A Minor Errata production.*
+
+- **Seed: 10000.** Every simulation uses the seed 10,000, and the same run index draws the same random numbers under every policy (common random numbers), so the comparisons between policies are paired.
+- Each simulation writes one `results.json`, the single source of every number. Re-running with the same seed and the pinned dependencies reproduces it; `REPRODUCE.md` records the results of doing so.
+- These are models for curiosity, built on assumed numbers that each video states. They are not studies of any real shop, road, route, airline or flat market, and they are not advice.
+
+## Contents
+
+| Folder | Video | What it simulates |
+|---|---|---|
+| `sim01_checkout/` | Checkout queues (Short) | Five tills: separate lines, separate lines with switching, one snake queue |
+| `sim02_phantom_jam/` | Phantom jam (Short) | One-lane ring road, Nagel-Schreckenberg model, one driver brakes |
+| `sim03_plane_boarding/` | Plane boarding (Short and long) | 12 rows by 6 seats, one aisle; boarding orders compared |
+| `sim04_bus_bunching/` | Bus bunching (Short) | Loop route, 20 stops, 6 buses; leave alone, extra bus, holding rules |
+| `sim05_optimal_stopping/` | The 37% rule (Short) | Flat hunting among 20 flats; the 37% rule against a lower-the-bar rule |
+
+Each folder holds `model.py` (the model), `run.py` (the 10,000-run experiment), `tokens.py` (derived and picture-run numbers, and an optional check that each number quoted in a narration script matches `results.json`), `tests/`, and the committed outputs (`results.json`, plus `sens.json`, `sweep.json` and per-run `.npz` files where the simulation has them).
+
+## Set-up
+
+Python 3.11 to 3.13 and [uv](https://docs.astral.sh/uv/). The dependencies are pinned in `pyproject.toml` (NumPy 2.3.5; pytest 8.4.2 for the tests).
+
+```
+uv sync
+uv run pytest
+```
+
+Run every command from the repository root. `run.py` and `tokens.py` rewrite the `results.json` files in place, so copy the repository first if you want to compare against the committed files. Timing fields in `results.json` (`elapsed_s`, `runtime_s`, `wall_s`) depend on the machine; everything else is deterministic.
+
+## Reproducing each video
+
+The commands use the defaults: 10,000 runs per case and 1,000 per sensitivity setting. Fewer runs give different numbers from the videos; only the defaults reproduce them. The checkout simulation takes seconds, the jam, bus and 37% simulations about a minute each, plane boarding several minutes. After `run.py`, `tokens.py` adds the derived numbers and the picture run (run 1, or the run chosen by the rule the video states). With `--script PATH` it instead checks every `{{token}}` in a narration script against `results.json`.
+
+| Video | Commands | Where the numbers are |
+|---|---|---|
+| Checkout queues | `uv run python sim01_checkout/run.py`<br>`uv run python -I sim01_checkout/tokens.py` | `sim01_checkout/results.json`: `policies`, `sweep`, `run1`, `derived` |
+| Phantom jam | `uv run python sim02_phantom_jam/run.py`<br>`uv run python -I sim02_phantom_jam/tokens.py` | `sim02_phantom_jam/results.json`: `tap`, `notap`, `sparse`, `steady1`, `derived`, `pic`; `sweep.json` |
+| Plane boarding (Short and long) | `uv run python sim03_plane_boarding/run.py`<br>`uv run python -I sim03_plane_boarding/tokens.py` | `sim03_plane_boarding/results.json`: `base`, `nobags`, `swap10`, `long`, `rank`, `sensitivity`, `derived`; `sens.json` |
+| Bus bunching | `uv run python sim04_bus_bunching/run.py`<br>`uv run python -I sim04_bus_bunching/tokens.py` | `sim04_bus_bunching/results.json`: `cases`, `paired`, `sensitivity`, `derived`, `pic`; `sens.json` |
+| The 37% rule | `uv run python -I sim05_optimal_stopping/run.py`<br>`uv run python -I sim05_optimal_stopping/tokens.py` | `sim05_optimal_stopping/results.json`: `cases`, `paired`, `sensitivity`, `derived`, `pic`; `sens.json` |
+
+`run.py` also takes `--runs N`, `--sens-runs N` (`--sweep-runs N` for the checkout and jam simulations) for quick trial runs, and `--stage` to run one stage of the larger simulations (for example `--stage main`).
+
+## Licence
+
+- **Code:** MIT, see `LICENSE`.
+- **Text and case files** (this README, `REPRODUCE.md`, and the `results.json`, `sens.json`, `sweep.json` and `.npz` output files): CC BY 4.0, <https://creativecommons.org/licenses/by/4.0/>.
+
+The videos themselves, with their narration, artwork and music, are separate works and are not part of this repository.
+
+A Minor Errata production.

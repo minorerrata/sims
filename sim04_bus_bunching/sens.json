@@ -1,0 +1,723 @@
+{
+ "runs": 1000,
+ "results": {
+  "base": {
+   "params": {},
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 6.878,
+    "schedule_hold": 3.519,
+    "headway_hold": 3.449,
+    "extra_bus": 6.371
+   },
+   "mean_trip_min": {
+    "none": 29.447,
+    "schedule_hold": 27.397,
+    "headway_hold": 26.467,
+    "extra_bus": 28.83
+   },
+   "wait_over_half_H_none": 1.72,
+   "wait_over_half_H_headway_hold": 0.862,
+   "headway_cv": {
+    "none": 0.871,
+    "schedule_hold": 0.078,
+    "headway_hold": 0.085,
+    "extra_bus": 0.955
+   },
+   "any_bunch_ever_none": 1.0,
+   "bunch_time_share_none": 0.7377,
+   "share_wait_gt_H": {
+    "none": 0.3298,
+    "schedule_hold": 0.0104,
+    "headway_hold": 0.0064,
+    "extra_bus": 0.2957
+   },
+   "crowd_pax_share_none": 0.3796,
+   "crowd_bus_share_none": 0.1737,
+   "cap_event_share_none": 0.0598,
+   "loop_time_min": {
+    "none": 44.78,
+    "schedule_hold": 48.01,
+    "headway_hold": 46.18,
+    "extra_bus": 44.4
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.822,
+   "holds_beat_none_wait": 1.0,
+   "holds_beat_none_trip": 0.984,
+   "extra_vs_headway_wait_min": 2.922,
+   "extra_vs_none_wait_min": -0.507
+  },
+  "board_1.5": {
+   "params": {
+    "board_s": 1.5
+   },
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 5.642,
+    "schedule_hold": 3.575,
+    "headway_hold": 3.501,
+    "extra_bus": 5.141
+   },
+   "mean_trip_min": {
+    "none": 27.774,
+    "schedule_hold": 27.449,
+    "headway_hold": 26.486,
+    "extra_bus": 27.195
+   },
+   "wait_over_half_H_none": 1.411,
+   "wait_over_half_H_headway_hold": 0.875,
+   "headway_cv": {
+    "none": 0.707,
+    "schedule_hold": 0.076,
+    "headway_hold": 0.083,
+    "extra_bus": 0.778
+   },
+   "any_bunch_ever_none": 0.999,
+   "bunch_time_share_none": 0.6263,
+   "share_wait_gt_H": {
+    "none": 0.2493,
+    "schedule_hold": 0.0119,
+    "headway_hold": 0.0066,
+    "extra_bus": 0.2115
+   },
+   "crowd_pax_share_none": 0.2938,
+   "crowd_bus_share_none": 0.1357,
+   "cap_event_share_none": 0.0311,
+   "loop_time_min": {
+    "none": 43.93,
+    "schedule_hold": 48.0,
+    "headway_hold": 46.12,
+    "extra_bus": 43.62
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "extra_bus",
+    "schedule_hold",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.822,
+   "holds_beat_none_wait": 0.999,
+   "holds_beat_none_trip": 0.857,
+   "extra_vs_headway_wait_min": 1.64,
+   "extra_vs_none_wait_min": -0.501
+  },
+  "board_4": {
+   "params": {
+    "board_s": 4.0
+   },
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 8.742,
+    "schedule_hold": 3.438,
+    "headway_hold": 3.376,
+    "extra_bus": 8.302
+   },
+   "mean_trip_min": {
+    "none": 32.112,
+    "schedule_hold": 27.319,
+    "headway_hold": 26.476,
+    "extra_bus": 31.532
+   },
+   "wait_over_half_H_none": 2.185,
+   "wait_over_half_H_headway_hold": 0.844,
+   "headway_cv": {
+    "none": 1.054,
+    "schedule_hold": 0.082,
+    "headway_hold": 0.093,
+    "extra_bus": 1.166
+   },
+   "any_bunch_ever_none": 1.0,
+   "bunch_time_share_none": 0.8396,
+   "share_wait_gt_H": {
+    "none": 0.429,
+    "schedule_hold": 0.0092,
+    "headway_hold": 0.0073,
+    "extra_bus": 0.4014
+   },
+   "crowd_pax_share_none": 0.4837,
+   "crowd_bus_share_none": 0.2229,
+   "cap_event_share_none": 0.1017,
+   "loop_time_min": {
+    "none": 46.5,
+    "schedule_hold": 48.01,
+    "headway_hold": 46.33,
+    "extra_bus": 46.03
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.773,
+   "holds_beat_none_wait": 1.0,
+   "holds_beat_none_trip": 1.0,
+   "extra_vs_headway_wait_min": 4.926,
+   "extra_vs_none_wait_min": -0.44
+  },
+  "lam_0.3": {
+   "params": {
+    "lam_per_min": 0.3
+   },
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 5.531,
+    "schedule_hold": 3.596,
+    "headway_hold": 3.527,
+    "extra_bus": 5.008
+   },
+   "mean_trip_min": {
+    "none": 27.656,
+    "schedule_hold": 27.476,
+    "headway_hold": 26.544,
+    "extra_bus": 27.057
+   },
+   "wait_over_half_H_none": 1.383,
+   "wait_over_half_H_headway_hold": 0.882,
+   "headway_cv": {
+    "none": 0.681,
+    "schedule_hold": 0.078,
+    "headway_hold": 0.085,
+    "extra_bus": 0.749
+   },
+   "any_bunch_ever_none": 0.993,
+   "bunch_time_share_none": 0.6053,
+   "share_wait_gt_H": {
+    "none": 0.2363,
+    "schedule_hold": 0.0131,
+    "headway_hold": 0.0075,
+    "extra_bus": 0.198
+   },
+   "crowd_pax_share_none": 0.048,
+   "crowd_bus_share_none": 0.0134,
+   "cap_event_share_none": 0.0006,
+   "loop_time_min": {
+    "none": 43.86,
+    "schedule_hold": 48.01,
+    "headway_hold": 46.14,
+    "extra_bus": 43.55
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "extra_bus",
+    "schedule_hold",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.758,
+   "holds_beat_none_wait": 0.998,
+   "holds_beat_none_trip": 0.772,
+   "extra_vs_headway_wait_min": 1.482,
+   "extra_vs_none_wait_min": -0.523
+  },
+  "lam_0.7": {
+   "params": {
+    "lam_per_min": 0.7
+   },
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 7.213,
+    "schedule_hold": 3.44,
+    "headway_hold": 3.374,
+    "extra_bus": 6.765
+   },
+   "mean_trip_min": {
+    "none": 29.715,
+    "schedule_hold": 27.314,
+    "headway_hold": 26.407,
+    "extra_bus": 29.183
+   },
+   "wait_over_half_H_none": 1.803,
+   "wait_over_half_H_headway_hold": 0.843,
+   "headway_cv": {
+    "none": 0.881,
+    "schedule_hold": 0.078,
+    "headway_hold": 0.086,
+    "extra_bus": 0.998
+   },
+   "any_bunch_ever_none": 1.0,
+   "bunch_time_share_none": 0.8081,
+   "share_wait_gt_H": {
+    "none": 0.3757,
+    "schedule_hold": 0.0082,
+    "headway_hold": 0.0057,
+    "extra_bus": 0.3413
+   },
+   "crowd_pax_share_none": 0.6486,
+   "crowd_bus_share_none": 0.4142,
+   "cap_event_share_none": 0.1951,
+   "loop_time_min": {
+    "none": 44.8,
+    "schedule_hold": 48.01,
+    "headway_hold": 46.21,
+    "extra_bus": 44.44
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.845,
+   "holds_beat_none_wait": 1.0,
+   "holds_beat_none_trip": 1.0,
+   "extra_vs_headway_wait_min": 3.391,
+   "extra_vs_none_wait_min": -0.448
+  },
+  "cv_0.05": {
+   "params": {
+    "cv": 0.05
+   },
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 5.701,
+    "schedule_hold": 3.505,
+    "headway_hold": 3.406,
+    "extra_bus": 5.206
+   },
+   "mean_trip_min": {
+    "none": 27.995,
+    "schedule_hold": 27.391,
+    "headway_hold": 26.221,
+    "extra_bus": 27.356
+   },
+   "wait_over_half_H_none": 1.425,
+   "wait_over_half_H_headway_hold": 0.852,
+   "headway_cv": {
+    "none": 0.707,
+    "schedule_hold": 0.04,
+    "headway_hold": 0.039,
+    "extra_bus": 0.779
+   },
+   "any_bunch_ever_none": 1.0,
+   "bunch_time_share_none": 0.5778,
+   "share_wait_gt_H": {
+    "none": 0.2441,
+    "schedule_hold": 0.0026,
+    "headway_hold": 0.0002,
+    "extra_bus": 0.2096
+   },
+   "crowd_pax_share_none": 0.2785,
+   "crowd_bus_share_none": 0.1272,
+   "cap_event_share_none": 0.0335,
+   "loop_time_min": {
+    "none": 44.19,
+    "schedule_hold": 48.01,
+    "headway_hold": 45.71,
+    "extra_bus": 43.71
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "extra_bus",
+    "schedule_hold",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.916,
+   "holds_beat_none_wait": 1.0,
+   "holds_beat_none_trip": 0.936,
+   "extra_vs_headway_wait_min": 1.8,
+   "extra_vs_none_wait_min": -0.495
+  },
+  "cv_0.25": {
+   "params": {
+    "cv": 0.25
+   },
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 8.378,
+    "schedule_hold": 3.641,
+    "headway_hold": 3.631,
+    "extra_bus": 7.858
+   },
+   "mean_trip_min": {
+    "none": 31.282,
+    "schedule_hold": 27.493,
+    "headway_hold": 27.393,
+    "extra_bus": 30.689
+   },
+   "wait_over_half_H_none": 2.095,
+   "wait_over_half_H_headway_hold": 0.908,
+   "headway_cv": {
+    "none": 1.026,
+    "schedule_hold": 0.189,
+    "headway_hold": 0.186,
+    "extra_bus": 1.122
+   },
+   "any_bunch_ever_none": 1.0,
+   "bunch_time_share_none": 0.8931,
+   "share_wait_gt_H": {
+    "none": 0.4229,
+    "schedule_hold": 0.0441,
+    "headway_hold": 0.0451,
+    "extra_bus": 0.3879
+   },
+   "crowd_pax_share_none": 0.4963,
+   "crowd_bus_share_none": 0.2296,
+   "cap_event_share_none": 0.094,
+   "loop_time_min": {
+    "none": 45.72,
+    "schedule_hold": 48.02,
+    "headway_hold": 47.91,
+    "extra_bus": 45.4
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.511,
+   "holds_beat_none_wait": 1.0,
+   "holds_beat_none_trip": 0.976,
+   "extra_vs_headway_wait_min": 4.227,
+   "extra_vs_none_wait_min": -0.52
+  },
+  "fleet_5": {
+   "params": {
+    "buses": 5
+   },
+   "H_min": 9.6,
+   "mean_wait_min": {
+    "none": 7.507,
+    "schedule_hold": 4.307,
+    "headway_hold": 4.237,
+    "extra_bus": 6.878
+   },
+   "mean_trip_min": {
+    "none": 30.242,
+    "schedule_hold": 28.075,
+    "headway_hold": 27.331,
+    "extra_bus": 29.447
+   },
+   "wait_over_half_H_none": 1.564,
+   "wait_over_half_H_headway_hold": 0.883,
+   "headway_cv": {
+    "none": 0.762,
+    "schedule_hold": 0.066,
+    "headway_hold": 0.078,
+    "extra_bus": 0.871
+   },
+   "any_bunch_ever_none": 0.998,
+   "bunch_time_share_none": 0.6492,
+   "share_wait_gt_H": {
+    "none": 0.2981,
+    "schedule_hold": 0.0079,
+    "headway_hold": 0.0076,
+    "extra_bus": 0.2592
+   },
+   "crowd_pax_share_none": 0.4522,
+   "crowd_bus_share_none": 0.2522,
+   "cap_event_share_none": 0.0879,
+   "loop_time_min": {
+    "none": 45.29,
+    "schedule_hold": 48.01,
+    "headway_hold": 46.55,
+    "extra_bus": 44.78
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.764,
+   "holds_beat_none_wait": 0.999,
+   "holds_beat_none_trip": 0.983,
+   "extra_vs_headway_wait_min": 2.642,
+   "extra_vs_none_wait_min": -0.628
+  },
+  "fleet_7": {
+   "params": {
+    "buses": 7
+   },
+   "H_min": 6.857,
+   "mean_wait_min": {
+    "none": 6.371,
+    "schedule_hold": 2.958,
+    "headway_hold": 2.902,
+    "extra_bus": 6.048
+   },
+   "mean_trip_min": {
+    "none": 28.83,
+    "schedule_hold": 26.946,
+    "headway_hold": 25.927,
+    "extra_bus": 28.463
+   },
+   "wait_over_half_H_none": 1.858,
+   "wait_over_half_H_headway_hold": 0.846,
+   "headway_cv": {
+    "none": 0.955,
+    "schedule_hold": 0.088,
+    "headway_hold": 0.095,
+    "extra_bus": 1.039
+   },
+   "any_bunch_ever_none": 1.0,
+   "bunch_time_share_none": 0.7959,
+   "share_wait_gt_H": {
+    "none": 0.3549,
+    "schedule_hold": 0.0126,
+    "headway_hold": 0.0071,
+    "extra_bus": 0.3301
+   },
+   "crowd_pax_share_none": 0.3341,
+   "crowd_bus_share_none": 0.1295,
+   "cap_event_share_none": 0.0429,
+   "loop_time_min": {
+    "none": 44.4,
+    "schedule_hold": 48.0,
+    "headway_hold": 45.97,
+    "extra_bus": 44.14
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.785,
+   "holds_beat_none_wait": 1.0,
+   "holds_beat_none_trip": 0.982,
+   "extra_vs_headway_wait_min": 3.146,
+   "extra_vs_none_wait_min": -0.323
+  },
+  "hold_f_0.85": {
+   "params": {
+    "hold_f": 0.85
+   },
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 6.878,
+    "schedule_hold": 3.519,
+    "headway_hold": 3.509,
+    "extra_bus": 6.371
+   },
+   "mean_trip_min": {
+    "none": 29.447,
+    "schedule_hold": 27.397,
+    "headway_hold": 25.865,
+    "extra_bus": 28.83
+   },
+   "wait_over_half_H_none": 1.72,
+   "wait_over_half_H_headway_hold": 0.877,
+   "headway_cv": {
+    "none": 0.871,
+    "schedule_hold": 0.078,
+    "headway_hold": 0.178,
+    "extra_bus": 0.955
+   },
+   "any_bunch_ever_none": 1.0,
+   "bunch_time_share_none": 0.7377,
+   "share_wait_gt_H": {
+    "none": 0.3298,
+    "schedule_hold": 0.0104,
+    "headway_hold": 0.0363,
+    "extra_bus": 0.2957
+   },
+   "crowd_pax_share_none": 0.3796,
+   "crowd_bus_share_none": 0.1737,
+   "cap_event_share_none": 0.0598,
+   "loop_time_min": {
+    "none": 44.78,
+    "schedule_hold": 48.01,
+    "headway_hold": 44.87,
+    "extra_bus": 44.4
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.612,
+   "holds_beat_none_wait": 1.0,
+   "holds_beat_none_trip": 0.997,
+   "extra_vs_headway_wait_min": 2.862,
+   "extra_vs_none_wait_min": -0.507
+  },
+  "hold_f_0.90": {
+   "params": {
+    "hold_f": 0.9
+   },
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 6.878,
+    "schedule_hold": 3.519,
+    "headway_hold": 3.431,
+    "extra_bus": 6.371
+   },
+   "mean_trip_min": {
+    "none": 29.447,
+    "schedule_hold": 27.397,
+    "headway_hold": 25.927,
+    "extra_bus": 28.83
+   },
+   "wait_over_half_H_none": 1.72,
+   "wait_over_half_H_headway_hold": 0.858,
+   "headway_cv": {
+    "none": 0.871,
+    "schedule_hold": 0.078,
+    "headway_hold": 0.114,
+    "extra_bus": 0.955
+   },
+   "any_bunch_ever_none": 1.0,
+   "bunch_time_share_none": 0.7377,
+   "share_wait_gt_H": {
+    "none": 0.3298,
+    "schedule_hold": 0.0104,
+    "headway_hold": 0.0131,
+    "extra_bus": 0.2957
+   },
+   "crowd_pax_share_none": 0.3796,
+   "crowd_bus_share_none": 0.1737,
+   "cap_event_share_none": 0.0598,
+   "loop_time_min": {
+    "none": 44.78,
+    "schedule_hold": 48.01,
+    "headway_hold": 45.1,
+    "extra_bus": 44.4
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.848,
+   "holds_beat_none_wait": 1.0,
+   "holds_beat_none_trip": 0.998,
+   "extra_vs_headway_wait_min": 2.94,
+   "extra_vs_none_wait_min": -0.507
+  },
+  "hold_f_1.00": {
+   "params": {
+    "hold_f": 1.0
+   },
+   "H_min": 8.0,
+   "mean_wait_min": {
+    "none": 6.878,
+    "schedule_hold": 3.519,
+    "headway_hold": 3.519,
+    "extra_bus": 6.371
+   },
+   "mean_trip_min": {
+    "none": 29.447,
+    "schedule_hold": 27.397,
+    "headway_hold": 27.449,
+    "extra_bus": 28.83
+   },
+   "wait_over_half_H_none": 1.72,
+   "wait_over_half_H_headway_hold": 0.88,
+   "headway_cv": {
+    "none": 0.871,
+    "schedule_hold": 0.078,
+    "headway_hold": 0.076,
+    "extra_bus": 0.955
+   },
+   "any_bunch_ever_none": 1.0,
+   "bunch_time_share_none": 0.7377,
+   "share_wait_gt_H": {
+    "none": 0.3298,
+    "schedule_hold": 0.0104,
+    "headway_hold": 0.0102,
+    "extra_bus": 0.2957
+   },
+   "crowd_pax_share_none": 0.3796,
+   "crowd_bus_share_none": 0.1737,
+   "cap_event_share_none": 0.0598,
+   "loop_time_min": {
+    "none": 44.78,
+    "schedule_hold": 48.01,
+    "headway_hold": 48.05,
+    "extra_bus": 44.4
+   },
+   "order_wait": [
+    "headway_hold",
+    "schedule_hold",
+    "extra_bus",
+    "none"
+   ],
+   "order_trip": [
+    "schedule_hold",
+    "headway_hold",
+    "extra_bus",
+    "none"
+   ],
+   "headway_beats_schedule_wait": 0.491,
+   "holds_beat_none_wait": 1.0,
+   "holds_beat_none_trip": 0.917,
+   "extra_vs_headway_wait_min": 2.852,
+   "extra_vs_none_wait_min": -0.507
+  }
+ }
+}
