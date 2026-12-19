@@ -14,9 +14,9 @@ The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small ev
 |---|---|---|
 | [`sim01_checkout/`](sim01_checkout/README.md) | Checkout queues (Short) | Five tills: separate lines, separate lines with switching, one snake queue |
 | [`sim02_phantom_jam/`](sim02_phantom_jam/README.md) | Phantom jam (Short) | One-lane ring road, Nagel-Schreckenberg model, one driver brakes |
-| `sim03_plane_boarding/` | Plane boarding (Short and long) | 12 rows by 6 seats, one aisle; boarding orders compared |
-| `sim04_bus_bunching/` | Bus bunching (Short) | Loop route, 20 stops, 6 buses; leave alone, extra bus, holding rules |
-| `sim05_optimal_stopping/` | The 37% rule (Short) | Flat hunting among 20 flats; the 37% rule against a lower-the-bar rule |
+| [`sim03_plane_boarding/`](sim03_plane_boarding/README.md) | Plane boarding (Short and long) | 12 rows by 6 seats, one aisle; boarding orders compared |
+| [`sim04_bus_bunching/`](sim04_bus_bunching/README.md) | Bus bunching (Short) | Loop route, 20 stops, 6 buses; leave alone, extra bus, holding rules |
+| [`sim05_optimal_stopping/`](sim05_optimal_stopping/README.md) | The 37% rule (Short) | Flat hunting among 20 flats; the 37% rule against a lower-the-bar rule |
 
 Each linked folder README gives the video's question, the model and its assumptions, how to reproduce, and a table that traces every number in the video to a `results.json` key.
 
