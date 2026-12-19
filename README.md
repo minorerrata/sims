@@ -12,11 +12,13 @@ The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small ev
 
 | Folder | Video | What it simulates |
 |---|---|---|
-| `sim01_checkout/` | Checkout queues (Short) | Five tills: separate lines, separate lines with switching, one snake queue |
-| `sim02_phantom_jam/` | Phantom jam (Short) | One-lane ring road, Nagel-Schreckenberg model, one driver brakes |
+| [`sim01_checkout/`](sim01_checkout/README.md) | Checkout queues (Short) | Five tills: separate lines, separate lines with switching, one snake queue |
+| [`sim02_phantom_jam/`](sim02_phantom_jam/README.md) | Phantom jam (Short) | One-lane ring road, Nagel-Schreckenberg model, one driver brakes |
 | `sim03_plane_boarding/` | Plane boarding (Short and long) | 12 rows by 6 seats, one aisle; boarding orders compared |
 | `sim04_bus_bunching/` | Bus bunching (Short) | Loop route, 20 stops, 6 buses; leave alone, extra bus, holding rules |
 | `sim05_optimal_stopping/` | The 37% rule (Short) | Flat hunting among 20 flats; the 37% rule against a lower-the-bar rule |
+
+Each linked folder README gives the video's question, the model and its assumptions, how to reproduce, and a table that traces every number in the video to a `results.json` key.
 
 Each folder holds `model.py` (the model), `run.py` (the 10,000-run experiment), `tokens.py` (derived and picture-run numbers, and an optional check that each number quoted in a narration script matches `results.json`), `tests/`, and the committed outputs (`results.json`, plus `sens.json`, `sweep.json` and per-run `.npz` files where the simulation has them).
 
