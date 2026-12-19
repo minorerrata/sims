@@ -4,7 +4,7 @@
 
 The narration is a synthetic voice. All pictures are drawn in code from the simulation; no image is AI-generated. The video itself is not part of this repository.
 
-**Watch:** Not yet published.
+**Watch:** https://www.youtube.com/shorts/OGYrUkv3prc
 
 The channel: https://www.youtube.com/@tenthousandtuesdays
 

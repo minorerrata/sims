@@ -4,7 +4,7 @@
 
 The narration is a synthetic voice. The opening illustration is AI-generated. Neither is part of this repository.
 
-**Watch:** Not yet published.
+**Watch:** https://www.youtube.com/shorts/D2dlSsp4H7c
 
 The channel: https://www.youtube.com/@tenthousandtuesdays
 
