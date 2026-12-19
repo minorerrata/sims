@@ -65,7 +65,7 @@ Times are approximate positions in the 53-second video. Percentages are stored a
 | 0:10 | "TO BEAT: FLAT 1" | 1 | `pic.best_position` | In hunt 19 the best flat of the twenty was the first one viewed. |
 | 0:13 | "NO GOING BACK"; plate "20" for the last flat; "STUCK" | true | `pic.r37_stuck` | |
 | 0:18 | "10,000 HUNTS"; "ten thousand times" | 10000 | `runs` | |
-| 0:21 | "say no to 6 or 8 instead: worse" | 0.38; 0.3812 | `derived.p_best_r37_minus1`; `derived.p_best_r37_plus1` | Share finding the best flat at cut-offs 6 and 8, against 0.3821 at 7. The gaps are under one point; the exact formula gives 0.3793, 0.3820 and 0.3842 (`derived.p_best_r37_minus1_exact`, `derived.p_best_r37_plus1_exact`, `derived.r37_p_best_exact`). |
+| 0:21 | "say no to 6 or 8 instead: worse" | 0.38; 0.3812 | `derived.p_best_r37_minus1`; `derived.p_best_r37_plus1` | Share finding the best flat at cut-offs 6 and 8, against 0.3821 at 7. The simulated gaps (0.2 and 0.1 points) are within simulation noise; "worse" rests on the exact formula: 0.3793, 0.3842 and 0.3820 (`derived.p_best_r37_minus1_exact`, `derived.r37_p_best_exact`, `derived.p_best_r37_plus1_exact`). |
 | 0:22 | "THE BEST FLAT 38%" ("thirty-eight percent") | 0.3821 | `cases.r37.p_best.mean` | Share of 10,000 hunts in which the rule ended with the best flat. |
 | 0:25 | "THE LAST FLAT 35%" ("In more than a third, it got stuck with the last one") | 0.3524 | `cases.r37.stuck_share` | Share of hunts in which no flat after the cut-off was better than all before, so the rule took flat 20. |
 | 0:26 | "AVERAGE LAST FLAT: 11th BEST OF 20" ("Pot luck") | 10.9 | `derived.r37_stuck_mean_rank` (10.933 in `kill.k2_stuck.stuck_mean_rank`) | Mean place of the last flat in the stuck hunts, rounded to 11 (`kill.k2_stuck.stuck_median_rank` is 11). |
@@ -79,8 +79,8 @@ Times are approximate positions in the 53-second video. Percentages are stored a
 | 0:46 | "30%" for lower the bar | 0.3001 | `cases.rank_rule.p_best.mean` | |
 | 0:47 | "this time: 2nd BEST OF 20" | 2 | `pic.rank_rule_rank` | |
 | 0:48 | "TOP 5 OF 20: 89%" | 0.8911 | `derived.rank_rule_top5` | Share of hunts ending with one of the best five. |
-| 0:51 | "STUCK: 35% OF HUNTS" | 0.3524 | `cases.r37.stuck_share` | |
 | 0:50 | "on average: 11th OF 20" | 10.9 | `derived.r37_stuck_mean_rank` | As above. |
+| 0:51 | "STUCK: 35% OF HUNTS" | 0.3524 | `cases.r37.stuck_share` | |
 
 Numbers in the video description (the final cut does not show them):
 

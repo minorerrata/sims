@@ -20,7 +20,7 @@ The cases (`model.py`):
 
 - `none`: buses leave when they have finished loading. The video's "leave it" and "6 buses".
 - `extra_bus`: the same, with 7 buses on the same route. The video's "1 · add a bus".
-- `headway_hold`: at 4 of the 20 stops (every fifth stop), a bus may not leave sooner than 95% of the scheduled gap (7.6 minutes, 7:36) after the bus ahead left that stop, up to a cap of 15 minutes. The video's "make buses wait" and "hold back".
+- `headway_hold`: at 4 of the 20 stops (every fifth stop), a bus may not leave sooner than 95% of the scheduled gap (7.6 minutes, 7:36) after the bus ahead left that stop, holding at most 15 minutes. The video's "make buses wait" and "hold back".
 - `schedule_hold`: at the same 4 stops, a bus may not leave before its timetable time. Named in the video description only.
 
 Parameters (from `Params` in `model.py`, as saved in `results.json` under `params`):

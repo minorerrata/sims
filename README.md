@@ -14,7 +14,7 @@ The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small ev
 |---|---|---|
 | [`sim01_checkout/`](sim01_checkout/README.md) | Checkout queues (Short) | Five tills: separate lines, separate lines with switching, one snake queue |
 | [`sim02_phantom_jam/`](sim02_phantom_jam/README.md) | Phantom jam (Short) | One-lane ring road, Nagel-Schreckenberg model, one driver brakes |
-| [`sim03_plane_boarding/`](sim03_plane_boarding/README.md) | Plane boarding (Short and long) | 12 rows by 6 seats, one aisle; boarding orders compared |
+| [`sim03_plane_boarding/`](sim03_plane_boarding/README.md) | Plane boarding (Short) | 12 rows by 6 seats, one aisle; boarding orders compared |
 | [`sim04_bus_bunching/`](sim04_bus_bunching/README.md) | Bus bunching (Short) | Loop route, 20 stops, 6 buses; leave alone, extra bus, holding rules |
 | [`sim05_optimal_stopping/`](sim05_optimal_stopping/README.md) | The 37% rule (Short) | Flat hunting among 20 flats; the 37% rule against a lower-the-bar rule |
 
@@ -41,7 +41,7 @@ The commands use the defaults: 10,000 runs per case and 1,000 per sensitivity se
 |---|---|---|
 | Checkout queues | `uv run python sim01_checkout/run.py`<br>`uv run python -I sim01_checkout/tokens.py` | `sim01_checkout/results.json`: `policies`, `sweep`, `run1`, `derived` |
 | Phantom jam | `uv run python sim02_phantom_jam/run.py`<br>`uv run python -I sim02_phantom_jam/tokens.py` | `sim02_phantom_jam/results.json`: `tap`, `notap`, `sparse`, `steady1`, `derived`, `pic`; `sweep.json` |
-| Plane boarding (Short and long) | `uv run python sim03_plane_boarding/run.py`<br>`uv run python -I sim03_plane_boarding/tokens.py` | `sim03_plane_boarding/results.json`: `base`, `nobags`, `swap10`, `long`, `rank`, `sensitivity`, `derived`; `sens.json` |
+| Plane boarding (Short) | `uv run python sim03_plane_boarding/run.py`<br>`uv run python -I sim03_plane_boarding/tokens.py` | `sim03_plane_boarding/results.json`: `base`, `nobags`, `swap10`, `long`, `rank`, `sensitivity`, `derived`; `sens.json` |
 | Bus bunching | `uv run python sim04_bus_bunching/run.py`<br>`uv run python -I sim04_bus_bunching/tokens.py` | `sim04_bus_bunching/results.json`: `cases`, `paired`, `sensitivity`, `derived`, `pic`; `sens.json` |
 | The 37% rule | `uv run python -I sim05_optimal_stopping/run.py`<br>`uv run python -I sim05_optimal_stopping/tokens.py` | `sim05_optimal_stopping/results.json`: `cases`, `paired`, `sensitivity`, `derived`, `pic`; `sens.json` |
 
