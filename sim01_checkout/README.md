@@ -4,7 +4,7 @@
 
 The narration is a synthetic voice. The opening illustration, the till and the trolley sprites are AI-generated. None of these is part of this repository.
 
-**Watch:** Not yet published.
+**Watch:** https://www.youtube.com/shorts/2OBC11H6KMA
 
 The channel: https://www.youtube.com/@tenthousandtuesdays
 
