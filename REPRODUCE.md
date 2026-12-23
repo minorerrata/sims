@@ -77,6 +77,20 @@ Each figure printed in a video's description (and shown on screen) was compared 
 | Stuck with the last flat in 35% of hunts (3,524) | 35.24% | `cases.r37.stuck_share` |
 | Picture is hunt 19 | `pic` run index 18 (zero-based) | `pic` |
 
+### Parking (`sim09_parking/results.json`)
+
+Run on 24 December 2026 with `run.py --processes 1` at the defaults (151 s, same shared desktop at below-normal priority). `results.json` and `picture_run.json` came out identical, byte for byte. `uv run pytest sim09_parking`: 7 passed. `tokens.py`: every number matches.
+
+| Number in the video | Regenerated | Key |
+|---|---|---|
+| A closer space was empty 94% of the time | 94.33% | `cells.head.closer_than_gap_empty` |
+| 50 or more spaces closer: half the time | 51.02% | `cells.head.closer_by_at_least.50` |
+| Average trip: door first 122 s, first gap 175 s | 122.4 s; 175.0 s | `cells.head.speeds.10kmh_1.2ms` |
+| Everyone door first: 236 s | 235.7 s | `worlds.80_10kmh_1.2ms` |
+| Stops paying when three in four others do it | saves 0.03 s | `cells.share75.speeds.10kmh_1.2ms.door_saves` |
+| Stops paying if turning costs more than 53 s | 52.6 s | `cells.head.speeds.10kmh_1.2ms.door_saves` |
+| Car park 7,674: 81 cars arrived while the space by the door stood empty; race 1:51 and 2:52 | 81; 111.0 s; 171.9 s | `picture`; `picture_run.json` |
+
 The remaining numbers in each description are tokens in the same files and were verified by the `tokens.py` checks, which compare every quoted value with `results.json` at the precision shown.
 
 ## Licence
