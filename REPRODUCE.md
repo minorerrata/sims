@@ -77,6 +77,18 @@ Each figure printed in a video's description (and shown on screen) was compared 
 | Stuck with the last flat in 35% of hunts (3,524) | 35.24% | `cases.r37.stuck_share` |
 | Picture is hunt 19 | `pic` run index 18 (zero-based) | `pic` |
 
+### Escalator (`sim06_escalator/results.json`)
+
+Run on 26 December 2026 with `run.py` at the defaults (119 s, same shared desktop). `results.json` came out identical apart from the timing field (`timing_s`). `uv run pytest` for the whole repository: 176 passed, 8 skipped (they need the narration script, which is not in this repository). `tokens.py`: every number matches.
+
+| Number in the video | Regenerated | Key |
+|---|---|---|
+| Last person off: walk left 399 s, everybody stands 343 s | 398.88 s; 343.33 s | `headline.crowd_N500.A.clear_s.mean`; `.B.clear_s.mean` |
+| 14% sooner, in 10,000 of 10,000 runs | 13.93%; 100% | `headline.crowd_N500.clear_ratio_B_over_A`; `.share_B_faster_clear` |
+| Walkers 141 s to 205 s; standers 233 s to 205 s | 141.42 to 205.05; 232.77 to 204.97 | `headline.crowd_N500`: `t_walker`, `t_stander` |
+| Average person 196.5 s to 205.0 s | 196.49; 205.0 | `headline.crowd_N500`: `t_all` |
+| Quiet escalator: walkers save 28 s | 28.08 s | `headline.low_demand_30pm.diff_A_minus_B.t_walker.mean` |
+
 ### Parking (`sim09_parking/results.json`)
 
 Run on 24 December 2026 with `run.py --processes 1` at the defaults (151 s, same shared desktop at below-normal priority). `results.json` and `picture_run.json` came out identical, byte for byte. `uv run pytest sim09_parking`: 7 passed. `tokens.py`: every number matches.

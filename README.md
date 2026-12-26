@@ -1,6 +1,6 @@
 # Ten Thousand Tuesdays: simulation code
 
-The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small everyday question, builds a simple model of it in code, and runs it 10,000 times. Every simulated number shown on screen or written in a video description comes from one of the six simulations here; outside figures are cited to their papers.
+The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small everyday question, builds a simple model of it in code, and runs it 10,000 times. Every simulated number shown on screen or written in a video description comes from one of the seven simulations here; outside figures are cited to their papers.
 
 *A Minor Errata production.*
 
@@ -17,6 +17,7 @@ The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small ev
 | [`sim03_plane_boarding/`](sim03_plane_boarding/README.md) | Plane boarding (Short) | 12 rows by 6 seats, one aisle; boarding orders compared |
 | [`sim04_bus_bunching/`](sim04_bus_bunching/README.md) | Bus bunching (Short) | Loop route, 20 stops, 6 buses; leave alone, extra bus, holding rules |
 | [`sim05_optimal_stopping/`](sim05_optimal_stopping/README.md) | The 37% rule (Short) | Flat hunting among 20 flats; the 37% rule against a lower-the-bar rule |
+| [`sim06_escalator/`](sim06_escalator/README.md) | The escalator (Short) | One escalator, 500 people at once: stand right and walk left against everybody standing |
 | [`sim09_parking/`](sim09_parking/README.md) | Parking (Short) | One row of about 80 parked cars: take the first gap, or drive to the door first |
 
 Folder numbers follow the order in which the simulations were built, so there are gaps.
@@ -34,7 +35,7 @@ uv sync
 uv run pytest
 ```
 
-Run every command from the repository root. `run.py` and `tokens.py` rewrite the `results.json` files in place (for sim09, only `run.py` does), so copy the repository first if you want to compare against the committed files. Timing fields in `results.json` (`elapsed_s`, `runtime_s`, `wall_s`) depend on the machine; everything else is deterministic.
+Run every command from the repository root. `run.py` and `tokens.py` rewrite the `results.json` files in place (for sim06 and sim09, only `run.py` does), so copy the repository first if you want to compare against the committed files. Timing fields in `results.json` (`elapsed_s`, `runtime_s`, `wall_s`) depend on the machine; everything else is deterministic.
 
 ## Reproducing each video
 
@@ -47,9 +48,10 @@ The commands use the defaults: 10,000 runs per case and 1,000 per sensitivity se
 | Plane boarding (Short) | `uv run python sim03_plane_boarding/run.py`<br>`uv run python -I sim03_plane_boarding/tokens.py` | `sim03_plane_boarding/results.json`: `base`, `nobags`, `swap10`, `long`, `rank`, `sensitivity`, `derived`; `sens.json` |
 | Bus bunching | `uv run python sim04_bus_bunching/run.py`<br>`uv run python -I sim04_bus_bunching/tokens.py` | `sim04_bus_bunching/results.json`: `cases`, `paired`, `sensitivity`, `derived`, `pic`; `sens.json` |
 | The 37% rule | `uv run python -I sim05_optimal_stopping/run.py`<br>`uv run python -I sim05_optimal_stopping/tokens.py` | `sim05_optimal_stopping/results.json`: `cases`, `paired`, `sensitivity`, `derived`, `pic`; `sens.json` |
+| The escalator | `uv run python -I sim06_escalator/run.py`<br>`uv run python -I sim06_escalator/tokens.py`<br>`uv run python -I sim06_escalator/picture_run.py` | `sim06_escalator/results.json`: `headline`, `demand_sweep_rise24`, `rise_sweep_stream_w40`, `crossover`, `analytic`, `sensitivity_crowd500_rise24_w40`; `picture_run.json` |
 | Parking | `uv run python -I sim09_parking/run.py`<br>`uv run python -I sim09_parking/tokens.py` | `sim09_parking/results.json`: `cells`, `worlds`, `picture`; `picture_run.json` |
 
-Except for parking, `run.py` also takes `--runs N`, `--sens-runs N` (`--sweep-runs N` for the checkout and jam simulations) for quick trial runs, and `--stage` to run one stage of the larger simulations (for example `--stage main`).
+Except for the escalator and parking, `run.py` also takes `--runs N`, `--sens-runs N` (`--sweep-runs N` for the checkout and jam simulations) for quick trial runs, and `--stage` to run one stage of the larger simulations (for example `--stage main`).
 
 ## Licence
 

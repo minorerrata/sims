@@ -11,4 +11,4 @@ dependencies = ["numpy==2.3.5"]
 dev = ["pytest==8.4.2"]
 
 [tool.pytest.ini_options]
-testpaths = ["sim01_checkout", "sim02_phantom_jam", "sim03_plane_boarding", "sim04_bus_bunching", "sim05_optimal_stopping", "sim09_parking"]
+testpaths = ["sim01_checkout", "sim02_phantom_jam", "sim03_plane_boarding", "sim04_bus_bunching", "sim05_optimal_stopping", "sim06_escalator", "sim09_parking"]
