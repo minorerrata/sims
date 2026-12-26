@@ -1,6 +1,6 @@
 # Bus bunching: would one more bus fix it, or making buses wait?
 
-**Video:** "One More Bus Won't Fix Bunching: 10,000 Simulated Runs" (Ten Thousand Tuesdays, a Short)
+**Video:** "Why Buses Arrive in Pairs. One More Bus Barely Helped." (Ten Thousand Tuesdays, a Short)
 
 The narration is a synthetic voice. All pictures are drawn in code from the simulation; no image is AI-generated. The video itself is not part of this repository.
 

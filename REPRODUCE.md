@@ -57,7 +57,7 @@ Each figure printed in a video's description (and shown on screen) was compared 
 | 45 seconds saved | 44.71 s | `paired.random_vs_blocks.mean_b_minus_a_s` |
 | No bags: gap 3% (from 16%), random wins 64% | 3.44%; 15.74%; 63.91% | `derived.nobags_gap_pct`, `derived.base_gap_pct`, `paired.nobags_random_vs_blocks` |
 | Fastest order 2:38, 0.48 of the plan | 157.69 s; 0.48 | `base.steffen.mean_board_s`; `derived.steffen_over_blocks` |
-| Back row first 7:22 (long video) | 442.23 s | `base.back_to_front.mean_board_s` |
+| Back row first 7:22 (Short and long) | 442.23 s | `base.back_to_front.mean_board_s` |
 | Windows, middles, aisles 3:24 | 204.02 s | `base.wilma.mean_board_s` |
 | 7 passengers moved: 12% longer, still 38% faster than random | 11.77%; 37.96% | `swap10_penalty` |
 

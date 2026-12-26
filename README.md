@@ -45,7 +45,7 @@ The commands use the defaults: 10,000 runs per case and 1,000 per sensitivity se
 |---|---|---|
 | Checkout queues | `uv run python sim01_checkout/run.py`<br>`uv run python -I sim01_checkout/tokens.py` | `sim01_checkout/results.json`: `policies`, `sweep`, `run1`, `derived` |
 | Phantom jam | `uv run python sim02_phantom_jam/run.py`<br>`uv run python -I sim02_phantom_jam/tokens.py` | `sim02_phantom_jam/results.json`: `tap`, `notap`, `sparse`, `steady1`, `derived`, `pic`; `sweep.json` |
-| Plane boarding (Short) | `uv run python sim03_plane_boarding/run.py`<br>`uv run python -I sim03_plane_boarding/tokens.py` | `sim03_plane_boarding/results.json`: `base`, `nobags`, `swap10`, `long`, `rank`, `sensitivity`, `derived`; `sens.json` |
+| Plane boarding (Short) | `uv run python sim03_plane_boarding/run.py`<br>`uv run python -I sim03_plane_boarding/tokens.py` | `sim03_plane_boarding/results.json`: `base`, `d12`, `nobags`, `swap10`, `long`, `rank`, `sensitivity`, `derived`; `sens.json` |
 | Bus bunching | `uv run python sim04_bus_bunching/run.py`<br>`uv run python -I sim04_bus_bunching/tokens.py` | `sim04_bus_bunching/results.json`: `cases`, `paired`, `sensitivity`, `derived`, `pic`; `sens.json` |
 | The 37% rule | `uv run python -I sim05_optimal_stopping/run.py`<br>`uv run python -I sim05_optimal_stopping/tokens.py` | `sim05_optimal_stopping/results.json`: `cases`, `paired`, `sensitivity`, `derived`, `pic`; `sens.json` |
 | The escalator | `uv run python -I sim06_escalator/run.py`<br>`uv run python -I sim06_escalator/tokens.py`<br>`uv run python -I sim06_escalator/picture_run.py` | `sim06_escalator/results.json`: `headline`, `demand_sweep_rise24`, `rise_sweep_stream_w40`, `crossover`, `analytic`, `sensitivity_crowd500_rise24_w40`; `picture_run.json` |
