@@ -1,6 +1,6 @@
 # Ten Thousand Tuesdays: simulation code
 
-The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small everyday question, builds a simple model of it in code, and runs it 10,000 times. Every simulated number shown on screen or written in a video description comes from one of the seven simulations here; outside figures are cited to their papers.
+The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small everyday question, builds a simple model of it in code, and runs it 10,000 times. Every simulated number shown on screen or written in a video description comes from one of the eight simulations here; outside figures are cited to their papers.
 
 *A Minor Errata production.*
 
@@ -19,12 +19,13 @@ The code behind the **Ten Thousand Tuesdays** videos. Each video asks a small ev
 | [`sim05_optimal_stopping/`](sim05_optimal_stopping/README.md) | The 37% rule (Short) | Flat hunting among 20 flats; the 37% rule against a lower-the-bar rule |
 | [`sim06_escalator/`](sim06_escalator/README.md) | The escalator (Short) | One escalator, 500 people at once: stand right and walk left against everybody standing |
 | [`sim09_parking/`](sim09_parking/README.md) | Parking (Short) | One row of about 80 parked cars: take the first gap, or drive to the door first |
+| [`sim10_second_dates/`](sim10_second_dates/README.md) | Every jerk you dated twice (Short) | One town of 10,000 single people, looks and kindness unrelated: who gets a second date |
 
 Folder numbers follow the order in which the simulations were built, so there are gaps.
 
 Each linked folder README gives the video's question, the model and its assumptions, how to reproduce, and a table that traces every number in the video to a `results.json` key.
 
-Each folder holds `model.py` (the model), `run.py` (the 10,000-run experiment), `tokens.py` (derived and picture-run numbers, and an optional check that each number quoted in a narration script matches `results.json`), `tests/`, and the committed outputs (`results.json`, plus `sens.json`, `sweep.json` and per-run `.npz` files where the simulation has them).
+`sim10_second_dates` is one small town rather than 10,000 runs, so it has only `model.py`, `tests/` and `results.json`. Each of the other folders holds `model.py` (the model), `run.py` (the 10,000-run experiment), `tokens.py` (derived and picture-run numbers, and an optional check that each number quoted in a narration script matches `results.json`), `tests/`, and the committed outputs (`results.json`, plus `sens.json`, `sweep.json` and per-run `.npz` files where the simulation has them).
 
 ## Set-up
 
@@ -35,7 +36,7 @@ uv sync
 uv run pytest
 ```
 
-Run every command from the repository root. `run.py` and `tokens.py` rewrite the `results.json` files in place (for sim06 and sim09, only `run.py` does), so copy the repository first if you want to compare against the committed files. Timing fields in `results.json` (`elapsed_s`, `runtime_s`, `wall_s`) depend on the machine; everything else is deterministic.
+Run every command from the repository root. `run.py` and `tokens.py` rewrite the `results.json` files in place (for sim06 and sim09, only `run.py` does; for sim10, `model.py`), so copy the repository first if you want to compare against the committed files. Timing fields in `results.json` (`elapsed_s`, `runtime_s`, `wall_s`) depend on the machine; everything else is deterministic.
 
 ## Reproducing each video
 
@@ -50,8 +51,9 @@ The commands use the defaults: 10,000 runs per case and 1,000 per sensitivity se
 | The 37% rule | `uv run python -I sim05_optimal_stopping/run.py`<br>`uv run python -I sim05_optimal_stopping/tokens.py` | `sim05_optimal_stopping/results.json`: `cases`, `paired`, `sensitivity`, `derived`, `pic`; `sens.json` |
 | The escalator | `uv run python -I sim06_escalator/run.py`<br>`uv run python -I sim06_escalator/tokens.py`<br>`uv run python -I sim06_escalator/picture_run.py` | `sim06_escalator/results.json`: `headline`, `demand_sweep_rise24`, `rise_sweep_stream_w40`, `crossover`, `analytic`, `sensitivity_crowd500_rise24_w40`; `picture_run.json` |
 | Parking | `uv run python -I sim09_parking/run.py`<br>`uv run python -I sim09_parking/tokens.py` | `sim09_parking/results.json`: `cells`, `worlds`, `picture`; `picture_run.json` |
+| Every jerk you dated twice | `uv run python sim10_second_dates/model.py` | `sim10_second_dates/results.json`: `main`, `main_200_towns`, `variants` |
 
-Except for the escalator and parking, `run.py` also takes `--runs N`, `--sens-runs N` (`--sweep-runs N` for the checkout and jam simulations) for quick trial runs, and `--stage` to run one stage of the larger simulations (for example `--stage main`).
+Except for the escalator, parking and second dates, `run.py` also takes `--runs N`, `--sens-runs N` (`--sweep-runs N` for the checkout and jam simulations) for quick trial runs, and `--stage` to run one stage of the larger simulations (for example `--stage main`).
 
 ## Licence
 
