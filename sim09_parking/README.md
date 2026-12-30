@@ -4,7 +4,7 @@
 
 The narration is a synthetic voice. Every picture is drawn in code from the simulation; no image is AI-generated. The pigeon is not in the model. The video itself is not part of this repository.
 
-**Watch:** not yet published (the link is added when the video is public).
+**Watch:** <https://www.youtube.com/shorts/NMlyFvWDvrs>
 
 ## The question
 
